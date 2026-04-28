@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name        = "mlkem"
+version     = "1.0.0"
+description = "Academic pure-Python implementation of ML-KEM (FIPS 203)"
+readme      = "README.md"
+requires-python = ">=3.11"
+license     = { text = "MIT" }
+keywords    = ["post-quantum", "cryptography", "ML-KEM", "Kyber", "FIPS-203", "KEM", "PQC"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mlkem*"]
